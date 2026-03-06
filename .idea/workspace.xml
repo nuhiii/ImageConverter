@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e8f4d09d-aee5-4319-b0fb-5ea0f888b473" name="Changes" comment="Resize image">
+    <list default="true" id="e8f4d09d-aee5-4319-b0fb-5ea0f888b473" name="Changes" comment="Crop image">
+      <change afterPath="$PROJECT_DIR$/astro.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/images.py" beforeDir="false" afterPath="$PROJECT_DIR$/images.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -35,11 +37,12 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/Users/nuhiii/PycharmProjects/ImageConverter/Pokedex"
+    "last_opened_file_path": "/Users/nuhiii/PycharmProjects/ImageConverter"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/Pokedex" />
     </key>
   </component>
@@ -90,7 +93,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772765024070</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Crop image">
+      <option name="closed" value="true" />
+      <created>1772765194202</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1772765194202</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -98,6 +109,7 @@
     <MESSAGE value="Add blur effect to image and give it png extension" />
     <MESSAGE value="Also add greyscale effect to image and save as converted png file" />
     <MESSAGE value="Resize image" />
-    <option name="LAST_COMMIT_MESSAGE" value="Resize image" />
+    <MESSAGE value="Crop image" />
+    <option name="LAST_COMMIT_MESSAGE" value="Crop image" />
   </component>
 </project>
