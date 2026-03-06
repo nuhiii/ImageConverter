@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e8f4d09d-aee5-4319-b0fb-5ea0f888b473" name="Changes" comment="Add starter code and files for image manipulation">
+    <list default="true" id="e8f4d09d-aee5-4319-b0fb-5ea0f888b473" name="Changes" comment="Add blur effect to image and give it png extension">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/images.py" beforeDir="false" afterPath="$PROJECT_DIR$/images.py" afterDir="false" />
     </list>
@@ -67,11 +67,20 @@
       <option name="project" value="LOCAL" />
       <updated>1772763352152</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Add blur effect to image and give it png extension">
+      <option name="closed" value="true" />
+      <created>1772763772032</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1772763772032</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add starter code and files for image manipulation" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add starter code and files for image manipulation" />
+    <MESSAGE value="Add blur effect to image and give it png extension" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add blur effect to image and give it png extension" />
   </component>
 </project>
