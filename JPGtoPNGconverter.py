@@ -12,7 +12,10 @@ print(jpgFolder, pngFolder)
 if not os.path.exists(pngFolder):
     os.makedirs(pngFolder)
 
-# use os or pathlib module to grab the path to use the files in Pokedex and write to New
-# loop through the entire Pokedex folder and use PIL to convert each img to PNG
-
-# save the PNG images to the New/ folder
+# loop through Pokedex, convert images to png, save to New folder
+for filename in os.listdir(jpgFolder):
+    img = Image.open(f'{jpgFolder}{filename}')
+    # remove .jpg extension from filename so we can properly convert to .png extension
+    clean_name = os.path.splitext(filename)
+    print(clean_name)
+    #img.save(f'{pngFolder}{filename}.png', 'png')
