@@ -1,5 +1,6 @@
-from PIL import Image
+from PIL import Image, ImageFilter
 
 img = Image.open('./Pokedex/pikachu.jpg')
 
-print(img)
+filtered_img = img.filter(ImageFilter.BLUR)
+filtered_img.save("blur.png", 'png')
