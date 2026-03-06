@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e8f4d09d-aee5-4319-b0fb-5ea0f888b473" name="Changes" comment="Also add greyscale effect to image and save as converted png file">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="e8f4d09d-aee5-4319-b0fb-5ea0f888b473" name="Changes" comment="Resize image">
       <change beforePath="$PROJECT_DIR$/images.py" beforeDir="false" afterPath="$PROJECT_DIR$/images.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -83,13 +82,22 @@
       <option name="project" value="LOCAL" />
       <updated>1772764610847</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Resize image">
+      <option name="closed" value="true" />
+      <created>1772765024070</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1772765024070</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add starter code and files for image manipulation" />
     <MESSAGE value="Add blur effect to image and give it png extension" />
     <MESSAGE value="Also add greyscale effect to image and save as converted png file" />
-    <option name="LAST_COMMIT_MESSAGE" value="Also add greyscale effect to image and save as converted png file" />
+    <MESSAGE value="Resize image" />
+    <option name="LAST_COMMIT_MESSAGE" value="Resize image" />
   </component>
 </project>

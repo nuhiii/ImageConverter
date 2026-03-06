@@ -12,3 +12,6 @@ filtered_img.show()
 
 resized_img = img.resize((300, 300))
 resized_img.save("resized.png", 'png')
+
+cropped_img = img.crop(box=(100, 100, 400, 400))
+cropped_img.save("cropped.png", 'png')
