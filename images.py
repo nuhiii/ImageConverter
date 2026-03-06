@@ -7,3 +7,8 @@ filtered_img.save("blur.png", 'png')
 
 filtered_img1 = img.convert('L')
 filtered_img1.save("grey.png", 'png')
+
+filtered_img.show()
+
+resized_img = img.resize((300, 300))
+resized_img.save("resized.png", 'png')
