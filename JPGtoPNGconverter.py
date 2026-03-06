@@ -16,6 +16,6 @@ if not os.path.exists(pngFolder):
 for filename in os.listdir(jpgFolder):
     img = Image.open(f'{jpgFolder}{filename}')
     # remove .jpg extension from filename so we can properly convert to .png extension
-    clean_name = os.path.splitext(filename)
-    print(clean_name)
-    #img.save(f'{pngFolder}{filename}.png', 'png')
+    clean_name = os.path.splitext(filename)[0]
+    #print(clean_name)
+    img.save(f'{pngFolder}{clean_name}.png', 'png')
